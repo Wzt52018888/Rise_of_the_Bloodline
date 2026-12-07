@@ -15,4 +15,4 @@
 > - [点击链接加入群聊【哈缇的小窝⑥群】](https://qm.qq.com/q/Kky1xdZ2Uy)
 > - [~~点击链接加入群聊【哈缇的小窝⑦群】（正在废弃）~~](https://qm.qq.com/q/zirgj6aXEO)
 > - [~~点击链接加入群聊【哈缇的小窝⑧群】（正在废弃）~~](https://qm.qq.com/q/86BB0p0lLG)
-> - [~~点击链接加入群聊【哈缇的小窝⑨群】（因妄图单飞被发现而废弃）~~](https://qm.qq.com/q/E7qrDoRssg)
+> - [~~点击链接加入群聊【哈缇的小窝⑨群】（因妄图建立新秩序被发现而斩立决）~~](https://qm.qq.com/q/E7qrDoRssg)
